@@ -1,8 +1,6 @@
 <p align="center"> 
 <img src="https://d1rkab7tlqy5f1.cloudfront.net/Websections/TU%20Delft%20Huisstijl/TU_Delft_logo_RGB.png" width="150">
 <img src="https://pbs.twimg.com/media/C8jxAgNXYAAIVWq.png" width="230">
-<img src="http://dittlab.tudelft.nl/images/template-content/DiTTLab_logo_transparent_cropped.gif" width="200">
+<img src="http://dittlab.tudelft.nl/images/template-content/DiTTLab_logo_transparent_cropped.gif" width="150">
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/European_Commission.svg/2000px-European_Commission.svg.png" width="150">
-<img src="http://www.mpip-mainz.mpg.de/1425736/NEW-Logo-ERC-OUTLINE-1380191904.png" width="100">
-<img src="http://staffwww.dcs.shef.ac.uk/people/J.Gao/images/SETA-logo.png" width="180">
 </p>
