@@ -2,7 +2,7 @@
 
 This work is done as part of the PhD work in Delft University of Technology. The PhD student working on this is funded by the EU Horizon 2020 SETA project under the grant agreement no: 688082.
 
-# Usage Policy
+## Usage Policy
 
 If you are using this MATLAB library, kindly cite the associated papers and if you are using the shapefiles, acknowledge the map @ Openstreet Maps Contributors extracted from [Bbike](http://extract.bbbike.org).
 
