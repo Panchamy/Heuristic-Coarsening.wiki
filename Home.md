@@ -2,6 +2,10 @@
 
 This work is done as part of the PhD work in Delft University of Technology. The PhD student working on this is funded by the EU Horizon 2020 SETA project under the grant agreement no: 688082.
 
+# Usage Policy
+
+If you are using this MATLAB library, kindly cite the associated papers and if you are using the shapefiles, acknowledge the map @ Openstreet Maps Contributors extracted from [Bbike](http://extract.bbbike.org).
+
 ## Main Functions
 **main_create_network.m** - Generates links and nodes tables from shape files. The shape files are extracted from [http://extract.bbbike.org](http://extract.bbbike.org). For shape files from other sources, you can easily edit the functions inside these script files if the columns are different. This function requires .shp file and a lookup table, if the road type is not numerical. A sample lookup table for Openstreet Maps(OSM) is given in _lookuptable.mat_
 
