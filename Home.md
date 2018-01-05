@@ -1,6 +1,6 @@
 # Heuristic Coarsening Framework for Generating Multiscale Transport Networks
 
-This work is done as part of the Ph.D. work in the Delft University of Technology. The project is funded by the EU Horizon 2020 SETA project under the grant agreement no: 688082.
+This work is done as part of the Ph.D. work in the Delft University of Technology. The project is funded by the EU Horizon 2020 SETA project under the grant agreement no: 688082. This repository provides the MATLAB code to create a directed graph from the shape files and also create the multiscale graphs using heuristic coarsening.
 
 ## Main Functions
 
