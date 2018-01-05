@@ -10,10 +10,12 @@ There are two script files and various functions in the library. We explain the 
 
 **main_coarsening.m** - Generates the links and nodes tables of the multi-scale graph. Edit the parameters to get different scales of graphs. Plot the results using plot_network.m function. This requires a weighted network as input and other parameters which are detailed inside the script itself.
 
+The matlab code is provided as a git repository found [here](https://github.com/Panchamy/Heuristic-Coarsening).
+
 ## Sample Data
 We have pre-run the functions and saved some sample network. 
 
-The Amsterdam shape files in [shapefiles](https://github.com/Panchamy/Heuristic-Coarsening/tree/master/shapefiles) folder is used to create _network.mat_ by running main_create_network.m. Then, the main_coarsening.m is run with parameters (study_area = 0, threshold = 1000, iterations = 1000, pruning = 0, constraint_links = 1) to obtain _network-reduction.mat_.  We have also saved a study area example with parameters (study_area = 1, threshold = 1000, iterations = 1000, pruning = 0, constraint_links = 1) in _network-reduction-study-area.mat_
+The shape files for Amsterdam network in [shapefiles](https://github.com/Panchamy/Heuristic-Coarsening/tree/master/shapefiles) folder is used to create _network.mat_ by running main_create_network.m. Then, the main_coarsening.m is run with parameters (study_area = 0, threshold = 1000, iterations = 1000, pruning = 0, constraint_links = 1) to obtain _network-reduction.mat_.  We have also saved a study area example with parameters (study_area = 1, threshold = 1000, iterations = 1000, pruning = 0, constraint_links = 1) in _network-reduction-study-area.mat_
 
 ## How to Run
 Run the script file _main_coarsening.m_, if you want to use the provided sample shapefiles of Amsterdam. You can edit the parameters inside this script. Run _main_create_network.m_ first, if you want to use your own shapefiles. Check if the shapefile inside the script file points to the right folder. Then run _main_coarsening.m_.
