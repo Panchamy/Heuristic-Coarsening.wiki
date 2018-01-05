@@ -26,6 +26,6 @@ If you are using this MATLAB library, kindly cite the associated papers and if y
 
 ## Contact
 
-If you have any queries regarding the code, send me an email @ (P.K.Krishnakumari@tudelft.nl).
+If you have any queries regarding the code, send me an email @ P.K.Krishnakumari@tudelft.nl.
 
  
