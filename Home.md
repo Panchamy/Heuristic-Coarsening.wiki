@@ -24,4 +24,8 @@ Run the script file _main_coarsening.m_, if you want to use the provided sample 
 
 If you are using this MATLAB library, kindly cite the associated papers and if you are using the shapefiles, acknowledge the map @ Openstreet Maps Contributors extracted from [Bbike](http://extract.bbbike.org).
 
+## Contact
+
+If you have any queries regarding the code, send me an [email](P.K.Krishnakumari@tudelft.nl).
+
  
