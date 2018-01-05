@@ -10,7 +10,7 @@ There are two script files and various functions in the library. We explain the 
 
 **main_coarsening.m** - Generates the links and nodes tables of the multi-scale graph. Edit the parameters to get different scales of graphs. Plot the results using plot_network.m function. This requires a weighted network as input and other parameters which are detailed inside the script itself.
 
-The matlab code is provided as a git repository found [here](https://github.com/Panchamy/Heuristic-Coarsening).
+The MATLAB code is provided as a git repository found [here](https://github.com/Panchamy/Heuristic-Coarsening).
 
 ## Sample Data
 We have pre-run the functions and saved some sample network. 
