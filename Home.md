@@ -15,14 +15,14 @@ The MATLAB code is provided as a git repository found [here](https://github.com/
 ## Sample Data
 We have pre-run the functions and saved some sample network. 
 
-The shape files for Amsterdam network in [shapefiles](https://github.com/Panchamy/Heuristic-Coarsening/tree/master/shapefiles) folder is used to create _network.mat_ by running main_create_network.m. Then, the main_coarsening.m is run with parameters (study_area = 0, threshold = 1000, iterations = 1000, pruning = 0, constraint_links = 1) to obtain _network-reduction.mat_.  We have also saved a study area example with parameters (study_area = 1, threshold = 1000, iterations = 1000, pruning = 0, constraint_links = 1) in _network-reduction-study-area.mat_
+The shape files for Amsterdam network in [shapefiles](https://github.com/Panchamy/Heuristic-Coarsening/tree/master/shapefiles) folder is used to create _network.mat_ by running main_create_network.m. Then, the main_coarsening.m is run with parameters (flag_study_area = 0, threshold = 1000, iterations = 1000, pruning = 0, constraint_links = 1) to obtain _network-reduction.mat_.  We have also saved a study area example with parameters (flag_study_area = 1, threshold = 1000, iterations = 1000, pruning = 0, constraint_links = 1) in _network-reduction-study-area.mat_. An example where all the intersections are preserved is also given with parameters (flag_intersection = 1, threshold = 0, iterations = 1000, pruning = 0, constraint_links = 1) in _network-intersection.mat_
 
 ## How to Run
 Run the script file _main_coarsening.m_, if you want to use the provided sample shapefiles of Amsterdam. You can edit the parameters inside this script. Run _main_create_network.m_ first, if you want to use your own shapefiles. Check if the shapefile inside the script file points to the right folder. Then run _main_coarsening.m_.
 
 ## Usage Policy
 
-If you are using this MATLAB library, kindly cite the associated papers and if you are using the shapefiles, acknowledge the map @ Openstreet Maps Contributors extracted from [Bbike](http://extract.bbbike.org).
+If you are using this MATLAB library, kindly cite the associated paper and if you are using the shapefiles, acknowledge the map @ Openstreet Maps Contributors extracted from [Bbike](http://extract.bbbike.org).
 
 ## Contact
 
