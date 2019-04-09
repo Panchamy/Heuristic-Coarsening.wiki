@@ -21,7 +21,7 @@ The shape files for Amsterdam network in [shapefiles](https://github.com/Pancham
 We have also saved a study area example in _network-reduction-study-area.mat_ with the following parameters:
 * flag_study_area = 1, threshold = 1000, iterations = 1000, pruning = 0, constraint_links = 1 
 
-An example where all the intersections are preserved is also given in _network-intersection.mat_ which used the following parameters:
+An example where all the intersections are preserved is also given in _network-reduction-intersection.mat_ which used the following parameters:
 * flag_intersection = 1, threshold = 0, iterations = 1000, pruning = 0, constraint_links = 1 
 
 ## How to Run
