@@ -13,9 +13,9 @@ There are two script files and various functions in the library. We explain the 
 The MATLAB code is provided as a git repository found [here](https://github.com/Panchamy/Heuristic-Coarsening).
 
 ## Sample Data
-We have pre-run the functions and saved some sample network. 
+We have pre-run the functions and saved some sample network. The shape files for Amsterdam network in [shapefiles](https://github.com/Panchamy/Heuristic-Coarsening/tree/master/shapefiles) folder is used to create _network.mat_ by running main_create_network.m. 
 
-The shape files for Amsterdam network in [shapefiles](https://github.com/Panchamy/Heuristic-Coarsening/tree/master/shapefiles) folder is used to create _network.mat_ by running main_create_network.m. main_coarsening.m is run to obtain _network-reduction.mat_ with the following parameters: 
+main_coarsening.m is run to obtain _network-reduction.mat_ with the following parameters: 
 * flag_study_area = 0, threshold = 1000, iterations = 1000, pruning = 0, constraint_links = 1 
 
 We have also saved a study area example in _network-reduction-study-area.mat_ with the following parameters:
