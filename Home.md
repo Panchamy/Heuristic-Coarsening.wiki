@@ -17,8 +17,10 @@ We have pre-run the functions and saved some sample network.
 
 The shape files for Amsterdam network in [shapefiles](https://github.com/Panchamy/Heuristic-Coarsening/tree/master/shapefiles) folder is used to create _network.mat_ by running main_create_network.m. main_coarsening.m is run to obtain _network-reduction.mat_ with the following parameters: 
 * flag_study_area = 0, threshold = 1000, iterations = 1000, pruning = 0, constraint_links = 1 
+
 We have also saved a study area example in _network-reduction-study-area.mat_ with the following parameters:
 * flag_study_area = 1, threshold = 1000, iterations = 1000, pruning = 0, constraint_links = 1 
+
 An example where all the intersections are preserved is also given in _network-intersection.mat_ which used the following parameters:
 * flag_intersection = 1, threshold = 0, iterations = 1000, pruning = 0, constraint_links = 1 
 
