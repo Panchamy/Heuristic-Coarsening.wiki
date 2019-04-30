@@ -29,7 +29,9 @@ Run the script file _main_coarsening.m_, if you want to use the provided sample 
 
 ## Usage Policy
 
-If you are using this MATLAB library, kindly cite the associated paper and if you are using the shapefiles, acknowledge the map @ Openstreet Maps Contributors extracted from [Bbike](http://extract.bbbike.org).
+If you are using this MATLAB library, kindly cite the following paper:
+https://ieeexplore.ieee.org/document/8701619
+If you are using the shapefiles, acknowledge the map @ Openstreet Maps Contributors extracted from [Bbike](http://extract.bbbike.org).
 
 ## Contact
 
