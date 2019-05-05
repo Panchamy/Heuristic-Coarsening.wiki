@@ -31,6 +31,7 @@ Run the script file _main_coarsening.m_, if you want to use the provided sample 
 
 If you are using this MATLAB library, kindly cite the following paper:
 https://ieeexplore.ieee.org/document/8701619
+
 @article{krishnakumari2019heuristic,
   title={Heuristic Coarsening for Generating Multiscale Transport Networks},
   author={Krishnakumari, Panchamy and Cats, Oded and van Lint, Hans},
